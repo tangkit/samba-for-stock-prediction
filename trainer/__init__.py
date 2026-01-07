@@ -3,6 +3,6 @@
 Training module for SAMBA model
 """
 
-from .trainer import Trainer
+from .trainer import Trainer  # Export Trainer class
 
-__all__ = ['Trainer']
+__all__ = ['Trainer']  # Define exported symbols
